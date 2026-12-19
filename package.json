@@ -39,8 +39,8 @@
   "devDependencies": {
     "@babel/core": "7.29.7",
     "@babel/preset-env": "7.29.7",
-    "@sequencemedia/eslint-config-standard": "0.4.15",
-    "@sequencemedia/sinon-chai": "^0.0.263",
+    "@sequencemedia/eslint-config-standard": "0.4.16",
+    "@sequencemedia/sinon-chai": "^0.0.264",
     "chai": "^6.3.0",
     "coffeescript": "^2.7.1",
     "eslint": "10.17.0",
